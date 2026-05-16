@@ -1,0 +1,725 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; 
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    background-color: black;
+    color: white;
+    height: 60px;
+    width: 100%;
+    position: fixed;
+    top:0;
+    left:0;
+    z-index: 999;
+}
+.navbar .logo{
+    font-size: 35px;
+    padding: 0 40px;
+}
+
+.navbar .navdiv{
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+.navbar .navdiv a{
+    color:white;
+    text-decoration: none;
+    padding: 0 40px;
+    text-transform:capitalize ;
+    transition: 0.3s all ease;
+}
+.navbar .navdiv a:hover{
+    color: orange;
+}
+.navbar .navdiv a:active{
+    color: white;
+}
+
+
+
+
+
+/* footer */
+
+.footer {
+    background-color:black;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.footer-container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.footer-left h2 {
+    margin: 0;
+    font-size: 20px;
+    color: #f5c518;
+}
+
+.footer-left p {
+    font-size: 14px;
+    margin-top: 5px;
+    color: #ddd;
+}
+
+.footer-links a {
+    margin: 0 10px;
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color:orange;
+}
+
+.footer-right {
+    font-size: 13px;
+    color: #aaa;
+}
+
+
+
+
+
+
+/* home */
+.home-back{
+   background-image: url('library.jpg');
+   background-position: center;
+   background-size: cover;
+   height: 400px;
+   width: 100%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   padding: 20px 100px;
+   margin-top: 60px;
+}
+.home-back h1{
+    font-size: 70px;
+    color:white;
+    text-shadow: 0 0 10px black;
+    text-transform: capitalize;
+}
+.home-container1{
+    background-color: rgb(232,231,231);
+    height: 400px;
+    width: 100%;
+    padding: 10px 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.home-content1{
+    background-color: white;
+    border-radius: 20px;
+    width:100%;
+    height:350px;
+    display: flex;
+    align-items: center;
+    padding: 10px 80px;
+}
+.home-content1 img{
+    height: 300px;
+    width: 300px;
+    border-radius: 10px;
+    margin-right: 100px;
+}
+.home-content1 .para{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+}
+.home-content1 .para h1{
+    text-transform: capitalize;
+}
+
+
+/* registration */
+
+.register-back{
+   background-image: url('dash.jpg');
+   background-position: center;
+   background-size: cover;
+   height: 400px;
+   width: 100%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   padding: 20px 100px;
+   margin-top: 60px;
+}
+.register-back h1{
+    font-size: 70px;
+    color:white;
+    text-shadow: 0 0 10px black;
+    text-transform: capitalize;
+}
+.register-container1{
+    background-color: rgb(232,231,231);
+    height: 400px;
+    width: 100%;
+    padding: 10px 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.register-content1{
+    background-color: white;
+    border-radius: 20px;
+    width:100%;
+    height:350px;
+    display: flex;
+    align-items: center;
+    padding: 10px 80px;
+}
+.register-content1 img{
+    height: 300px;
+    width: 300px;
+    border-radius: 10px;
+    margin-right: 100px;
+}
+.register-content1 p{
+    width: 70%;
+}
+
+.register-container2{
+    background-color: rgb(232,231,231);
+    width: 100%;
+    height:auto;
+    padding: 40px 100px;
+    display: flex;
+}
+.register-container2 img{
+    height: auto;
+    width: 50%;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+.register-container2 .register-form{
+    height: 100%;
+    width: 50%;
+    background-color: white;
+    color:black;
+    display: flex;
+    flex-direction: column;
+    border-bottom-right-radius: 20px;
+    border-top-right-radius: 20px;
+    padding: 30px 90px;
+}
+.register-container2 .register-form h1{
+    text-align: center;
+    text-transform: capitalize;
+    font-size: 38px;
+}
+.register-container2 .register-form input{
+    height: 35px;
+    margin-bottom: 5px;
+    border-radius: 3px;
+    border:1px solid rgba(0, 0, 0,0.4);
+    padding: 0 20px;
+}
+.register-container2 .register-form #address{
+    height: 55px;
+}
+.register-container2 .register-form #submit{
+    background-color: blue;
+    color:white;
+    margin-top:10px ;
+    font-size: 18px;
+}
+.register-container2 .register-form #submit:hover{
+    background-color: rgb(0, 0, 205);
+    cursor: pointer;
+}
+.register-container2 .register-form #submit:active{
+    background-color: blue;
+}
+.link{
+    text-align: center;
+    text-transform: capitalize;
+}
+.link a{
+    text-decoration: none;
+}
+.link a:hover{
+    text-decoration: underline;
+}
+
+
+
+
+/* login */
+
+
+
+.login-back{
+   background-image: url('login.jpg');
+   background-position: center;
+   background-size: cover;
+   height: 400px;
+   width: 100%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   padding: 20px 100px;
+   margin-top: 60px;
+}
+.login-back h1{
+    font-size: 70px;
+    color:white;
+    text-shadow: 0 0 10px black;
+    text-transform: capitalize;
+}
+.login-container1{
+    background-color: rgb(232,231,231);
+    height: 400px;
+    width: 100%;
+    padding: 10px 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.login-content1{
+    background-color: white;
+    border-radius: 20px;
+    width:100%;
+    height:350px;
+    display: flex;
+    align-items: center;
+    padding: 10px 80px;
+}
+.login-content1 img{
+    height: 300px;
+    width: 300px;
+    border-radius: 10px;
+    margin-right: 100px;
+}
+.login-content1 p{
+    width: 70%;
+}
+
+
+.login-container2{
+    background-color: rgb(232,231,231);
+    height: 450px;
+    width: 100%;
+    padding: 30px 100px;
+    display: flex;
+}
+.login-container2 img{
+    height: 100%;
+    width: 50%;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+.login-container2 .login-form-content{
+    height: 100%;
+    width: 100%;
+    padding: 0 150px;
+    display: flex;
+}
+.login-container2 .login-form{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    padding: 30px 90px;
+    background-color: white;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+.login-form h1{
+    text-align: center;
+    text-transform: capitalize;
+    font-size: 38px;
+    margin-bottom: 10px;
+} 
+.login-form label{
+    font-size: 18px;
+    margin-bottom: 2px;
+}
+.login-form input{
+    height: 35px;
+    border-radius: 3px;
+    border:1px solid rgba(0, 0, 0,0.4);
+    padding: 0 20px;
+    margin-bottom: 20px;
+}
+.login-form #submit{
+    background-color: blue;
+    color:white;
+    margin-top: 10px;
+}
+.login-form #submit:hover{
+    background-color: rgb(0, 0, 205);
+    cursor: pointer;
+}
+.login-form #submit:active{
+    background-color:blue ;
+}
+
+
+
+
+
+
+
+
+/* dashoboard */
+
+.dash-back{
+   background-image: url('register.jpg');
+   background-position: center;
+   background-size: cover;
+   height: 400px;
+   width: 100%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   padding: 20px 100px;
+   margin-top: 60px;
+   
+}
+.dash-back h1{
+    font-size: 70px;
+    color:white;
+    text-shadow: 0 0 10px black;
+    text-transform: capitalize;
+}
+.dash-container1{
+    background-color: rgb(232,231,231);
+    height: 400px;
+    width: 100%;
+    padding: 10px 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.dash-content1{
+    background-color: white;
+    border-radius: 20px;
+    width:100%;
+    height:350px;
+    display: flex;
+    align-items: center;
+    padding: 10px 80px;
+}
+.dash-content1 img{
+    height: 300px;
+    width: 300px;
+    border-radius: 10px;
+    margin-right: 100px;
+}
+.dash-content1 p{
+    width: 70%;
+}
+.dash-container2{
+    background-color: rgb(232,231,231);
+    padding: 30px 150px;
+    height: 500px;
+    width: 100%;
+    display: flex;
+}
+.dash-container2 img{
+    height: 100%;
+    width: 50%;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius:20px;
+}
+.dash-container2 .dash-form{
+    background-color: white;
+    border-bottom-right-radius: 20px;
+    border-top-right-radius:20px ;
+    padding: 30px 90px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 50%;
+}
+.dash-form h1{
+    text-align: center;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+}
+.dash-form label{
+    font-size: 18px;
+    margin-bottom:2px;
+}
+.dash-form input{
+    height: 35px;
+    border-radius: 4px;
+    border:1px solid rgba(0, 0, 0,0.4);
+    margin-bottom: 10px;
+    padding: 0 20px;
+}
+.dash-form .btnn{
+    display: flex;
+    gap:25px;
+    justify-content: center;
+}
+.dash-form .btn{
+    background-color: blue;
+    color:white;
+    font-size: 17px;
+    margin-top: 10px;
+    height: 35px;
+    width: 130px;
+}
+.dash-form .btn:hover{
+    background-color: rgb(0, 0, 205);
+    cursor: pointer;
+}
+.dash-form .btn:active{
+    background-color: blue;
+}
+.dash-container3{
+    width: 100%;
+    height: auto;
+    background-color: rgb(232,231,231);
+    padding: 30px 100px;
+}
+.dash-books-data {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 20px;
+            background-color: white;
+            border-radius: 20px;
+            padding: 30px 100px;
+        }
+        .book-card {
+            width: 250px;
+            height: auto;
+            background: #f8f8f8;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+            padding: 15px;
+            text-align: center;
+        }
+        .book-card img{
+            height: 100px;
+            width: 100px;
+            border-radius: 8px;
+        }
+        .book-card h2 {
+            margin: 5px 0;
+            color: #333;
+            text-transform: capitalize;
+        }
+        .book-card p {
+            margin: 3px 0;
+            font-size: 14px;
+            color: #555;
+        }
+        .book-card form .btn{
+            background-color: red;
+            color:white;
+            padding: 5px;
+            border:none;
+            border-radius: 2px;
+        }
+        .book-card form .btn:hover{
+            background-color: rgb(211, 0, 0);
+            cursor: pointer;
+        }
+        .book-card form .btn:active{
+            background-color: red;
+        }
+        .dash-back .box{
+            color:black;
+        }
+        .dash-back .box p{
+            color:black;
+        }
+        p{
+            color:black;
+        }
+
+        
+        /* portal page */
+
+.portal-back{
+   background-image: url('portal.jpg');
+   background-position: center;
+   background-size: cover;
+   height: 400px;
+   width: 100%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   padding: 20px 100px;
+   margin-top: 60px;
+}
+.portal-back h1{
+    font-size: 70px;
+    color:white;
+    text-shadow: 0 0 10px black;
+    text-transform: capitalize;
+}
+.portal-container1{
+    background-color: rgb(232,231,231);
+    height: 400px;
+    width: 100%;
+    padding: 10px 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.portal-content1{
+    background-color: white;
+    border-radius: 20px;
+    width:100%;
+    height:350px;
+    display: flex;
+    align-items: center;
+    padding: 10px 80px;
+}
+.portal-content1 img{
+    height: 300px;
+    width: 300px;
+    border-radius: 10px;
+    margin-right: 100px;
+}
+.portal-content1 .para{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+}
+.portal-content1 .para h1{
+    text-transform: capitalize;
+}
+.portal-container2 {
+    background-color: rgb(232,231,231);
+    height: auto;
+    padding: 30px 100px;
+    width:100%;
+}
+.portal-container2 .portal-server-data {
+    padding: 20px 30px;
+    background-color: white;
+    border-radius: 20px;
+}
+.portal-server-data h1{
+    text-align: center;
+    text-transform: capitalize;
+}
+.portal-server-data table{
+    border: 1px solid rgba(0, 0, 0,0.4);
+    width: 100%;
+}
+.portal-server-data th{
+    background-color: blue;
+    color:white;
+    text-transform: capitalize;
+    text-align: center;
+    padding: 18px;
+}
+.admin-portal-data h1{
+    text-align: center;
+    text-transform: capitalize;
+}
+.portal-server-data td{
+    
+    text-align: center;
+    padding: 18px;
+}
+.portal-container3{
+    background-color: rgb(232,231,231);
+    height: auto;
+    padding: 30px 100px;
+    width:100%;
+}
+.admin-portal-data{
+    padding: 20px 30px;
+    background-color: white;
+    border-radius: 20px;
+}
+.admin-portal-data table{
+    border: 1px solid rgba(0, 0, 0,0.4);
+    width: 100%;
+}
+.admin-portal-data th{
+    background-color: blue;
+    color:white;
+    text-transform: capitalize;
+    text-align: center;
+    padding: 18px;
+}
+.admin-portal-data td{
+    
+    text-align: center;
+    padding: 18px;
+}
+.portal-container4{
+    background-color: rgb(232,231,231);
+    height: auto;
+    padding: 30px 100px;
+    width:100%;
+}
+
+
+.portal-container4 .portal-books{
+    background-color: white;
+    border-radius: 20px;
+    padding: 30px 150px;
+}
+.portal-books h1{
+    text-align: center;
+    text-transform: capitalize;
+}
+.portal-books table{
+     border: 1px solid rgba(0, 0, 0,0.4);
+    width: 100%;
+}
+.portal-books th{
+   background-color: blue;
+    color:white;
+    text-transform: capitalize;
+    text-align: center;
+    padding: 18px;
+}
+.portal-books td{
+    text-align: center;
+    padding: 18px;
+}
+.portal-books td .btn{
+    background-color: blue;
+    color:white;
+    padding: 8px;
+    border-radius: 3px;
+    border: none;
+}
+.portal-books td .btn:hover{
+    background-color: rgb(0, 0, 205);
+    cursor: pointer;
+}
+.portal-books td .btn:active{
+    background-color: blue;
+}
+
+.box{
+    background-color:white;
+    color:black;
+    width: 100%;
+    height: auto;
+    position: absolute;
+    top:200px;
+    left:500px;
+}
