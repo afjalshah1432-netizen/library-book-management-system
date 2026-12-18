@@ -723,3 +723,420 @@
     top:200px;
     left:500px;
 }
+
+
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+/* Make content sizing predictable */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Hamburger button: add a button with class="hamburger" in your navbar JSX/HTML */
+.hamburger {
+    display: none;
+    background: transparent;
+    border: 0;
+    color: white;
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 8px 14px;
+    z-index: 1002;
+}
+
+/* Slide-in mobile sidebar: add class="sidebar" to the menu and
+   class="open" when visible. Add class="sidebar-overlay" for backdrop. */
+.sidebar {
+    transition: transform 0.3s ease;
+}
+
+.sidebar-overlay {
+    display: none;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .navbar .logo {
+        font-size: 28px;
+        padding: 0 20px;
+    }
+
+    .navbar .navdiv a {
+        padding: 0 18px;
+    }
+
+    .home-back,
+    .register-back,
+    .login-back,
+    .dash-back,
+    .portal-back {
+        padding: 20px 35px;
+    }
+
+    .home-back h1,
+    .register-back h1,
+    .login-back h1,
+    .dash-back h1,
+    .portal-back h1 {
+        font-size: 52px;
+        text-align: center;
+    }
+
+    .home-container1,
+    .register-container1,
+    .login-container1,
+    .dash-container1,
+    .portal-container1 {
+        height: auto;
+        padding: 25px 35px;
+    }
+
+    .home-content1,
+    .register-content1,
+    .login-content1,
+    .dash-content1,
+    .portal-content1 {
+        height: auto;
+        padding: 25px;
+        gap: 25px;
+    }
+
+    .home-content1 img,
+    .register-content1 img,
+    .login-content1 img,
+    .dash-content1 img,
+    .portal-content1 img {
+        margin-right: 0;
+        width: 260px;
+        height: 260px;
+        object-fit: cover;
+    }
+
+    .register-container2,
+    .login-container2,
+    .dash-container2 {
+        padding: 25px 35px;
+    }
+
+    .register-container2 .register-form,
+    .login-container2 .login-form,
+    .dash-container2 .dash-form {
+        padding: 25px 35px;
+    }
+
+    .login-container2 .login-form-content {
+        padding: 0;
+    }
+
+    .dash-container3,
+    .portal-container2,
+    .portal-container3,
+    .portal-container4 {
+        padding: 25px 35px;
+    }
+
+    .dash-books-data {
+        padding: 25px;
+        justify-content: center;
+    }
+
+    .portal-container4 .portal-books {
+        padding: 25px;
+    }
+
+    .box {
+        position: static;
+        width: 100%;
+        margin: 20px auto;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .navbar {
+        height: 60px;
+        justify-content: space-between;
+        padding: 0 10px;
+    }
+
+    .navbar .logo {
+        font-size: 24px;
+        padding: 0 10px;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    /* Desktop navbar links hide on mobile.
+       The menu can be shown in a sidebar by adding these classes in JSX/HTML. */
+    .navbar .navdiv {
+        display: none;
+    }
+
+    .sidebar {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: min(280px, 82vw);
+        height: 100dvh;
+        padding: 75px 20px 25px;
+        background: #111;
+        z-index: 1001;
+        overflow-y: auto;
+        transform: translateX(100%);
+        visibility: hidden;
+        box-shadow: -5px 0 20px rgba(0, 0, 0, 0.25);
+    }
+
+    .sidebar.open {
+        transform: translateX(0);
+        visibility: visible;
+    }
+
+    .sidebar a {
+        display: block;
+        color: white;
+        text-decoration: none;
+        text-transform: capitalize;
+        padding: 15px 12px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        font-size: 16px;
+    }
+
+    .sidebar a:hover {
+        color: orange;
+    }
+
+    .sidebar-overlay {
+        display: block;
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.5);
+        opacity: 0;
+        visibility: hidden;
+        z-index: 1000;
+        transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    .sidebar-overlay.show {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .home-back,
+    .register-back,
+    .login-back,
+    .dash-back,
+    .portal-back {
+        height: 260px;
+        margin-top: 60px;
+        padding: 20px;
+        background-position: center;
+    }
+
+    .home-back h1,
+    .register-back h1,
+    .login-back h1,
+    .dash-back h1,
+    .portal-back h1 {
+        font-size: clamp(30px, 8vw, 42px);
+        line-height: 1.2;
+    }
+
+    .home-container1,
+    .register-container1,
+    .login-container1,
+    .dash-container1,
+    .portal-container1 {
+        padding: 20px 12px;
+    }
+
+    .home-content1,
+    .register-content1,
+    .login-content1,
+    .dash-content1,
+    .portal-content1 {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        padding: 20px 16px;
+        gap: 18px;
+        text-align: center;
+    }
+
+    .home-content1 img,
+    .register-content1 img,
+    .login-content1 img,
+    .dash-content1 img,
+    .portal-content1 img {
+        width: min(100%, 240px);
+        height: 220px;
+        margin: 0;
+        object-fit: cover;
+    }
+
+    .home-content1 .para,
+    .portal-content1 .para,
+    .register-content1 p,
+    .login-content1 p,
+    .dash-content1 p {
+        width: 100%;
+    }
+
+    .register-container2,
+    .login-container2,
+    .dash-container2 {
+        flex-direction: column;
+        height: auto;
+        padding: 20px 12px;
+    }
+
+    .register-container2 img,
+    .login-container2 img,
+    .dash-container2 img {
+        display: none;
+    }
+
+    .register-container2 .register-form,
+    .login-container2 .login-form,
+    .dash-container2 .dash-form {
+        width: 100%;
+        height: auto;
+        padding: 25px 18px;
+        border-radius: 14px;
+    }
+
+    .register-container2 .register-form h1,
+    .login-form h1 {
+        font-size: 30px;
+    }
+
+    .register-container2 .register-form input,
+    .login-form input,
+    .dash-form input {
+        width: 100%;
+        min-height: 42px;
+        padding: 0 12px;
+    }
+
+    .register-container2 .register-form #address {
+        min-height: 65px;
+    }
+
+    .dash-form .btnn {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .dash-form .btn {
+        max-width: 100%;
+    }
+
+    .dash-container3,
+    .portal-container2,
+    .portal-container3,
+    .portal-container4 {
+        padding: 20px 12px;
+    }
+
+    .dash-books-data {
+        padding: 15px;
+        gap: 12px;
+        justify-content: center;
+    }
+
+    .book-card {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    .portal-container2 .portal-server-data,
+    .portal-container3 .admin-portal-data,
+    .portal-container4 .portal-books {
+        padding: 15px;
+        border-radius: 12px;
+    }
+
+    /* Wide tables scroll horizontally instead of breaking the page */
+    .portal-server-data,
+    .admin-portal-data,
+    .portal-books {
+        overflow-x: auto;
+    }
+
+    .portal-server-data table,
+    .admin-portal-data table,
+    .portal-books table {
+        min-width: 600px;
+    }
+
+    .portal-server-data th,
+    .portal-server-data td,
+    .admin-portal-data th,
+    .admin-portal-data td,
+    .portal-books th,
+    .portal-books td {
+        padding: 10px;
+        white-space: nowrap;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .footer-links a {
+        margin: 0 5px;
+    }
+
+    .box {
+        position: static;
+        left: auto;
+        top: auto;
+        width: 100%;
+        padding: 15px;
+        margin: 15px auto;
+    }
+}
+
+/* Small phones */
+@media (max-width: 380px) {
+    .navbar .logo {
+        font-size: 20px;
+    }
+
+    .home-back h1,
+    .register-back h1,
+    .login-back h1,
+    .dash-back h1,
+    .portal-back h1 {
+        font-size: 28px;
+    }
+
+    .dash-form .btn {
+        width: 100%;
+    }
+}
